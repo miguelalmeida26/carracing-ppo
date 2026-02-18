@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs (do not commit)
+runs/
+logs/
+**/logs*/
+**/checkpoints*/
+events.out.tfevents*
+
+# Models / videos (keep out of repo; use Releases or LFS)
+*.zip
+*.mp4
+*.avi
+
+# Misc
+*.npz
